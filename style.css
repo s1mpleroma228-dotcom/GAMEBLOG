@@ -1,0 +1,117 @@
+.header {
+  background: #002c40;
+background: linear-gradient(90deg, rgba(0, 44, 64, 1) 21%, rgba(0, 110, 153, 1) 52%, rgba(0, 44, 64, 1) 100%);
+text-align: center;
+padding: 15px;
+box-shadow: 10px 10px 97px 2px rgba(0,0,0,1);
+-webkit-box-shadow: 10px 10px 97px 2px rgba(0,0,0,1);
+-moz-box-shadow: 10px 10px 97px 2px rgba(0,0,0,1);
+margin-bottom: 15px;
+}
+
+
+.logo {
+  height: 150px;
+}
+
+
+
+body {
+   font-family: "Tektur", sans-serif;
+  margin: 0;
+  background: #002c40;
+background: radial-gradient(circle, rgba(0, 44, 64, 1) 21%, rgba(0, 75, 105, 1) 52%, rgba(0, 44, 64, 1) 100%);
+
+
+}
+
+
+img {
+  display: inline-block;
+}
+
+
+
+
+.card {
+  background: #000d14;
+background: linear-gradient(90deg, rgba(0, 13, 20, 1) 21%, rgba(0, 57, 74, 1) 52%, rgba(0, 13, 20, 1) 100%);
+width: 650px;
+padding: 15px;
+border-radius: 10px;
+margin-left: auto;
+margin-right: auto;
+margin-bottom: 25px;
+box-shadow: 10px 10px 97px 2px rgba(0,0,0,1);
+-webkit-box-shadow: 10px 10px 97px 2px rgba(0,0,0,1);
+-moz-box-shadow: 10px 10px 97px 2px rgba(0,0,0,1);
+}
+
+.img-game {
+  width: 100%;
+  border-radius: 10px;
+}
+
+a {
+  color: rgb(62, 62, 63);
+}
+
+h1 {
+  color: white
+}
+
+.card:hover {
+  background: #00394A;
+background: linear-gradient(90deg, rgba(0, 57, 74, 1) 21%, rgba(0, 13, 20, 1) 52%, rgba(0, 57, 74, 1) 100%);
+
+
+}
+
+.card:hover a {
+  color: white;
+}
+
+
+
+
+.footer {
+  background: #000C12;
+background: linear-gradient(90deg, rgba(0, 12, 18, 1) 0%, rgba(6, 38, 51, 1) 50%, rgba(0, 12, 18, 1) 100%);
+  padding: 80px;
+  display: flex;
+    justify-content: center;
+}
+
+
+.social {
+  width: 80px;
+  height: 80px;
+  background-color: black;
+  border-radius: 50%;
+  margin: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: 1s ;
+}
+
+.social:hover {
+  background: #000C12;
+background: linear-gradient(180deg, rgba(0, 12, 18, 1) 0%, rgba(3, 17, 26, 1) 50%, rgba(0, 12, 18, 1) 100%);
+    transform: scale(1.08);
+}
+
+.video {
+  width: 100%;
+}
+
+
+p {
+  color: aliceblue;
+}
+
+.back {
+  margin-left: auto;
+  margin-top: auto;
+}
+
